@@ -1,0 +1,4 @@
+id,accumulation_day,loading_port,delivery_deadline,landing_port,capacity
+1,1,A,4,E,2000
+2,1,A,3,C,2000
+3,2,B,3,D,1000
