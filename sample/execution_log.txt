@@ -1,0 +1,38 @@
+=== Scheduling Execution Log ===
+Run at: 2025-09-29 02:01:57
+
+=== Greedy ===
+単純ヒューリスティックで計画を生成中...
+単純ヒューリスティックのスコア: 1681.30
+ship_id   order_id  depart  arrive  start  finish from_port to_port  wait  sail
+  ShipA         O1     0.0   101.0  401.0   401.0      Home     JKT 300.0 101.0
+  ShipA         O2   401.0   434.0  434.0   434.0       JKT     SIN   0.0  33.0
+  ShipA         O3   434.0   446.4  446.4   446.4       SIN     PKG   0.0  12.4
+  ShipA ReturnHome   446.4   583.0  583.0   583.0       PKG    Home   0.0 136.6
+  ShipB         O8     0.0   184.1  496.5   496.5      Home     SHA 312.4 184.1
+  ShipB         O9   496.5   527.1  527.1   527.1       SHA     PUS   0.0  30.6
+  ShipB         O4   527.1   657.7  657.7   657.7       PUS     SGN   0.0 130.6
+  ShipB ReturnHome   657.7   795.3  795.3   795.3       SGN    Home   0.0 137.6
+  ShipC        O10     0.0   200.8  562.9   562.9      Home     YOK 362.1 200.8
+  ShipC         O5   562.9   733.8  733.8   733.8       YOK     LCH   0.0 170.9
+  ShipC        O11   733.8   765.6  765.6   765.6       LCH     PEN   0.0  31.8
+  ShipC ReturnHome   765.6   910.9  910.9   910.9       PEN    Home   0.0 145.3
+  ShipA         O7   583.0   701.8  701.8   701.8      Home     MNL   0.0 118.8
+  ShipA         O6   701.8   733.9  733.9   733.9       MNL     KHH   0.0  32.1
+  ShipA        O12   733.9   786.0  825.5   825.5       KHH     HPH  39.5  52.1
+  ShipA ReturnHome   825.5   994.4  994.4   994.4       HPH    Home   0.0 168.9
+  ShipB        O13   795.3   954.8  954.8   954.8      Home     KEL   0.0 159.5
+  ShipB        O14   954.8   974.3  974.3   974.3       KEL     NBO   0.0  19.5
+  ShipB        O15   974.3  1025.8 1025.8  1025.8       NBO     KOB   0.0  51.5
+  ShipB ReturnHome  1025.8  1221.2 1221.2  1221.2       KOB    Home   0.0 195.4
+  ShipC        O16   910.9  1134.9 1134.9  1134.9      Home     CMB   0.0 224.0
+  ShipC        O18  1134.9  1160.4 1180.8  1180.8       CMB     MAA  20.4  25.5
+  ShipC        O17  1180.8  1219.2 1219.2  1219.2       MAA     BOM   0.0  38.4
+  ShipC ReturnHome  1219.2  1488.5 1488.5  1488.5       BOM    Home   0.0 269.3
+  ShipA        O19   994.4  1236.5 1236.5  1236.5      Home     COC   0.0 242.1
+  ShipA        O20  1236.5  1340.2 1340.2  1340.2       COC     DXB   0.0 103.7
+  ShipA ReturnHome  1340.2  1681.3 1681.3  1681.3       DXB    Home   0.0 341.1
+
+=== Heuristic ===
+厳密解探索を開始...
+❌ 可行解が見つかりません（tw_end を緩める / time_limit を延長してください）
